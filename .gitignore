@@ -1,0 +1,81 @@
+# ── Next.js ──────────────────────────────────────────────
+.next/
+out/
+build/
+
+# ── Node.js ──────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Environment variables ─────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# ── Package manager locks (keep one, ignore others) ───────
+# yarn.lock         # uncomment if using npm
+# package-lock.json # uncomment if using yarn
+
+# ── OS files ──────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ──────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+.history/
+
+# ── TypeScript ────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Testing ───────────────────────────────────────────────
+coverage/
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ── Build / dist outputs ──────────────────────────────────
+dist/
+.turbo/
+.vercel/
+.netlify/
+
+# ── Large 3D / media assets (optional — remove if needed) ─
+# *.glb
+# *.gltf
+# public/floorplan.jpeg
+# public/site-photo.jpeg
+
+# ── Misc ──────────────────────────────────────────────────
+.cache/
+.parcel-cache/
+*.tgz
+*.zip
